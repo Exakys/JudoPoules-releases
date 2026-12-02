@@ -1,0 +1,27 @@
+Judo Poules
+Copyright (c) 2026 Yoann Chardon et Judo Club Meximieux. Tous droits réservés.
+
+Conditions d'utilisation
+
+1. Ce logiciel est la propriété de ses auteurs. Il est protégé par le Code de la propriété
+   intellectuelle.
+
+2. Le Judo Club Meximieux est autorisé à l'utiliser gratuitement pour ses besoins.
+   Toute autre utilisation demande l'accord préalable des auteurs.
+
+3. Sauf accord écrit des auteurs, il est interdit de modifier, décompiler, revendre ou
+   redistribuer le logiciel. Le partager avec d'autres personnes, en tout ou en partie,
+   n'est pas autorisé non plus.
+
+4. Le logiciel est fourni « tel quel », sans garantie. Les auteurs ne sont pas responsables
+   des dommages pouvant résulter de son utilisation. Vérifiez toujours les poules avant une
+   compétition.
+
+5. Données personnelles : le logiciel traite localement les noms, années de naissance et poids
+   des judokas. Aucune donnée n'est envoyée sur Internet : la lecture des scans (OCR) se fait
+   sur l'ordinateur, et seule la recherche de mises à jour contacte GitHub, sans transmettre de
+   données. La base des judokas et les compétitions sont chiffrées par mot de passe. Le club
+   utilisateur reste responsable du traitement de ces données (RGPD).
+
+6. Le logiciel inclut des composants tiers, régis par leurs propres licences : voir
+   THIRD-PARTY-NOTICES.txt.
